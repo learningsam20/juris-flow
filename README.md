@@ -5,6 +5,8 @@ Enterprise legal intelligence — **knowledge hub**, **grounded contract review*
 
 OPA/Rego default-deny. Local-first LLM with cloud adapters when you need them.
 
+**Overview Deck: [View](https://gamma.app/docs/JurisFlow-Enterprise-Legal-Intelligence-4gc9y1xl8g0r4p6)**
+
 > **Educational only — not legal advice.**
 
 <p align="center">
